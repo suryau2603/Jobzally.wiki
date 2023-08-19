@@ -16,7 +16,12 @@ It is divided into five categories
 * Referees
 
 ## Getting started
+Download Jobzally app from your mobile. You can get the link from your administrator or find it on Playstore or iStore
+
+To use the web app, navigate to google and search www.jobzally.com.
+
 ### How to get started as a Job seeker
+* 
 
 ## User Interface Overview
 
