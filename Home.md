@@ -1,14 +1,13 @@
 Welcome to the Jobzally wiki!
 
-Table of Contets
-1. Getting Started(#getting-started)
-2. User Interface Overview(#user-interface-overview)
-3. Navigating the Interface(#navigating-the-interface)
+# Table of Contets
+1. [Getting Started](#getting-started)
+2. [User Interface Overview](#user-interface-overview)
+3. [Navigating the Interface](#navigating-the-interface)
 
-# Getting started
+## Getting started
+
+## User Interface Overview
 
 
-# User Interface Overview
-
-
-# Navigating the Interface
+## Navigating the Interface
