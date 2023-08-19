@@ -19,8 +19,9 @@ Download Jobzally app from your mobile. You can get the link from your administr
 
 To use the web app, navigate to google and search www.jobzally.com.
 
-### How to get started as a Job seeker
+### How to set Job seeker account
 * Set up your account by signing up on Jobzally
+
 * Select Job seeker in the dropdown as shown in the below image
 * Provide the required details and accept the terms & conditions by enabling the check box.
 
